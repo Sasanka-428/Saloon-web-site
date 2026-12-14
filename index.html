@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111014" />
+    <meta name="description" content="A fresh cut, a new color, a little time for yourself. Find your look at Sixtynine Saloon." />
+    <title>Sixtynine Saloon | Hair, color & care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#111014",
+              paper: "#f5f0e8",
+              lime: "#d8b56d",
+              muted: "#aaa5ad",
+              panel: "#1b191f"
+            },
+            fontFamily: {
+              sans: ["DM Sans", "sans-serif"],
+              display: ["Playfair Display", "serif"]
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-ink font-sans text-paper antialiased">
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#home" aria-label="Sixtynine Saloon home">SIXTY<span> NINE</span><small>SALOON</small></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#prices">Prices</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a class="nav-book" href="#booking">Appointments <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=2200&q=88" alt="A sunlit, modern hair salon with styling chairs and mirrors" fetchpriority="high" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span></span> GOOD HAIR. GOOD ENERGY.</p>
+          <h1 id="hero-title">Make room<br />for <em>yourself.</em></h1>
+          <div class="hero-bottom">
+            <p>A considered cut, a color that feels like you, and a little time to reset.</p>
+            <a class="round-link" href="#services" aria-label="Explore salon services"><i data-lucide="arrow-down" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="hero-stamp" aria-hidden="true"><span>YOUR HAIR,</span><strong>YOUR<br />RULES</strong></div>
+      </section>
+
+      <section class="intro-band">
+        <p class="eyebrow">A SALON FOR ALL YOUR SIDES</p>
+        <p class="intro-copy">Come as you are.<br /><span>Leave a little more you.</span></p>
+        <p class="intro-note">At Sixtynine, great hair starts with a good conversation. We make space for the look you want and the moment you need.</p>
+      </section>
+
+      <section class="services-overview section-pad" id="services">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WHAT WE DO</p>
+            <h2>Services made <em>for you.</em></h2>
+          </div>
+          <p class="overview-note">From a quick refresh to a complete transformation, find a service tailored to your style.</p>
+        </div>
+        <div class="service-card-grid">
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=900&q=85" alt="Modern hairstyle with soft, natural movement" loading="lazy" />
+            <div><span>01</span><h3>Hair styles</h3><p>Everyday looks, event styling and polished finishes.</p><a href="#booking">Book this service <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Professional haircut in a salon" loading="lazy" />
+            <div><span>02</span><h3>Hair cuts</h3><p>Fresh trims and modern cuts shaped to suit you.</p><a href="#prices">View prices <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=85" alt="Stylist applying hair colour" loading="lazy" />
+            <div><span>03</span><h3>Hair colour</h3><p>Beautiful tones, highlights and colour refreshes.</p><a href="#booking">Book this service <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1519697520749-bc3c7f8f3e6e?auto=format&fit=crop&w=900&q=85" alt="Hair treatment and care" loading="lazy" />
+            <div><span>04</span><h3>Hair treatment</h3><p>Nourishing care to help your hair look and feel its best.</p><a href="#booking">Book this service <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=85" alt="Relaxing massage treatment" loading="lazy" />
+            <div><span>05</span><h3>Body massage</h3><p>Take a pause and enjoy a relaxing wellness session.</p><a href="#booking">Book this service <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          </article>
+          <article class="service-card">
+            <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=85" alt="Beauty salon service" loading="lazy" />
+            <div><span>06</span><h3>Other services</h3><p>Ask us about additional beauty and grooming care.</p><a href="#booking">Enquire now <i data-lucide="arrow-up-right" aria-hidden="true"></i></a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="services-section section-pad" id="prices">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SIMPLE & CLEAR</p>
+            <h2>Our service <em>menu.</em></h2>
+          </div>
+          <p class="price-note">Sample starting prices in LKR. Please update these rates to match your salon before publishing.</p>
+        </div>
+        <div class="service-layout">
+          <div class="service-photo-wrap">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=85" alt="Stylist carefully working on a client's hair" loading="lazy" />
+            <span class="photo-caption">YOUR CHAIR IS WAITING</span>
+          </div>
+          <div class="service-list">
+            <article class="service-group">
+              <div class="service-title"><span>01</span><h3>Haircuts & hairstyles</h3><i data-lucide="scissors" aria-hidden="true"></i></div>
+              <div class="service-row"><span>Signature haircut</span><span>From LKR 1,500</span></div>
+              <div class="service-row"><span>Wash, cut & finish</span><span>From LKR 2,000</span></div>
+              <div class="service-row"><span>Blow-dry / styling</span><span>From LKR 1,200</span></div>
+              <div class="service-row"><span>Updo / occasion hairstyle</span><span>From LKR 2,000</span></div>
+            </article>
+            <article class="service-group">
+              <div class="service-title"><span>02</span><h3>Color & highlights</h3><i data-lucide="sparkles" aria-hidden="true"></i></div>
+              <div class="service-row"><span>Root refresh</span><span>From LKR 3,500</span></div>
+              <div class="service-row"><span>Full colour</span><span>From LKR 5,500</span></div>
+              <div class="service-row"><span>Highlights / balayage</span><span>From LKR 7,500</span></div>
+            </article>
+            <article class="service-group">
+              <div class="service-title"><span>03</span><h3>Treatments & care</h3><i data-lucide="flower-2" aria-hidden="true"></i></div>
+              <div class="service-row"><span>Deep conditioning</span><span>From LKR 2,500</span></div>
+              <div class="service-row"><span>Scalp care ritual</span><span>From LKR 3,000</span></div>
+              <div class="service-row"><span>Smoothing treatment</span><span>From LKR 6,500</span></div>
+            </article>
+            <article class="service-group">
+              <div class="service-title"><span>04</span><h3>More ways to unwind</h3><i data-lucide="heart" aria-hidden="true"></i></div>
+              <div class="service-row"><span>Relaxing body massage</span><span>From LKR 4,000</span></div>
+              <div class="service-row"><span>Bridal & event styling</span><span>From LKR 5,000</span></div>
+              <div class="service-row"><span>Other services</span><span>Ask us</span></div>
+            </article>
+          </div>
+        </div>
+        <p class="service-footnote">Prices are sample starting rates and may vary by hair length and consultation. Message us for a personalized quote.</p>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-pad gallery-inner">
+          <div class="section-heading gallery-heading">
+            <div><p class="eyebrow">A LITTLE INSPIRATION</p><h2>Made in the <em>chair.</em></h2></div>
+            <div class="gallery-filters" role="group" aria-label="Filter gallery">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-button" type="button" data-filter="cuts" aria-pressed="false">Cuts</button>
+              <button class="filter-button" type="button" data-filter="color" aria-pressed="false">Color</button>
+              <button class="filter-button" type="button" data-filter="space" aria-pressed="false">The space</button>
+            </div>
+          </div>
+          <div class="gallery-grid">
+            <button class="gallery-item gallery-tall" type="button" data-category="color" data-full="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1500&q=90" aria-label="View warm brunette color inspiration">
+              <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=900&q=85" alt="Warm brunette hair with soft natural movement" loading="lazy" /><span>SOFT MOVEMENT</span>
+            </button>
+            <button class="gallery-item" type="button" data-category="cuts" data-full="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=1500&q=90" aria-label="View fresh haircut inspiration">
+              <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=85" alt="A fresh, effortless haircut" loading="lazy" /><span>THE EVERYDAY CUT</span>
+            </button>
+            <button class="gallery-item" type="button" data-category="space" data-full="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d3?auto=format&fit=crop&w=1500&q=90" aria-label="View the salon space">
+              <img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d3?auto=format&fit=crop&w=900&q=85" alt="A calm, light-filled salon interior" loading="lazy" /><span>TAKE A BREATH</span>
+            </button>
+            <button class="gallery-item" type="button" data-category="color" data-full="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1500&q=90" aria-label="View luminous color inspiration">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Luminous dimensional hair color inspiration" loading="lazy" /><span>COLOR, YOUR WAY</span>
+            </button>
+            <button class="gallery-item gallery-wide" type="button" data-category="cuts" data-full="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1500&q=90" aria-label="View polished styling inspiration">
+              <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1200&q=85" alt="Polished salon styling with a natural finish" loading="lazy" /><span>GOOD HAIR DAYS</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section-pad" id="about">
+        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1200&q=85" alt="Bright, modern Sixtynine Saloon interior" loading="lazy" />
+        <div>
+          <p class="eyebrow">WELCOME TO SIXTYNINE</p>
+          <h2>Your time to <em>shine.</em></h2>
+          <p>Great style starts with great care. Our goal is to make every visit comfortable, personal, and full of confidence. Tell us the look you have in mind and we’ll help you choose the right service.</p>
+          <a class="about-link" href="#booking">Make an appointment <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        </div>
+      </section>
+
+      <section class="booking-section section-pad" id="booking">
+        <div class="booking-copy">
+          <p class="eyebrow">YOUR NEXT GOOD HAIR DAY</p>
+          <h2>Let's make<br />it <em>happen.</em></h2>
+          <p>Tell us what you have in mind. We’ll confirm your appointment and help you choose the right service.</p>
+          <div class="contact-details">
+            <p><i data-lucide="message-circle" aria-hidden="true"></i><span><strong>WhatsApp</strong> Add the salon number in script.js</span></p>
+            <p><i data-lucide="clock-3" aria-hidden="true"></i><span><strong>Opening hours</strong> Add your business hours</span></p>
+            <p><i data-lucide="map-pin" aria-hidden="true"></i><span><strong>Location</strong> Add your salon address</span></p>
+          </div>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <div class="form-row">
+            <label>Your name<input name="name" type="text" autocomplete="name" placeholder="Name" required /></label>
+            <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="Your number" required /></label>
+          </div>
+          <label>What are you looking for?
+            <select name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Haircut / hairstyle</option><option>Hair color</option><option>Hair treatment</option><option>Body massage</option><option>Bridal / event styling</option><option>Other service</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>Preferred date<input name="date" id="appointment-date" type="date" required /></label>
+            <label>Preferred time<input name="time" type="time" required /></label>
+          </div>
+          <label>Anything else? <span class="optional">OPTIONAL</span><textarea name="note" rows="3" placeholder="A little more about the look you want..."></textarea></label>
+          <button class="submit-button" type="submit">Request an appointment <i data-lucide="arrow-up-right" aria-hidden="true"></i></button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="closing-band">
+        <p>GOOD HAIR IS A GOOD PLACE TO START.</p>
+        <a href="#booking">Save yourself a chair <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+      </section>
+    </main>
+
+    <dialog class="image-dialog" id="image-dialog" aria-label="Gallery image">
+      <button class="dialog-close" type="button" aria-label="Close image"><i data-lucide="x" aria-hidden="true"></i></button>
+      <img id="dialog-image" alt="" />
+    </dialog>
+    <script src="script.js" defer></script>
+  </body>
+</html>
